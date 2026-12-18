@@ -1,0 +1,13 @@
+# Raw PRISM downloads (~30 MB per winter) - re-create with download_prism.py
+/data/
+# Intermediate results - re-create with season_metrics.py / summarize_years.py / make_map.py
+/output/
+# Python environment (specific to each computer)
+.venv/
+__pycache__/
+# Regenerated on every download run
+certs/ca_bundle.pem
+# Logs
+*.log
+.DS_Store
+blog_summary.txt
